@@ -1,0 +1,117 @@
+/* Side contact buttons */
+    .side-contact {
+      position: fixed;
+      top: 40%;
+      right: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 9999;
+    }
+
+    .side-contact a {
+      background-color: #22c55e;
+      color: #0d1117;
+      padding: 14px 16px;
+      border-radius: 8px 0 0 8px;
+      box-shadow: 0 4px 10px rgba(34, 197, 94, 0.5);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .side-contact a:hover {
+      background-color: #16a34a;
+    }
+
+    .side-contact .icon {
+      font-size: 1.4rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>NATURE'S POWER FOR A <span style="color:#22c55e;">WHITER SMILE</span></h1>
+      <p>Charcoal Dental Cure Powder</p>
+      <small>Activated Charcoal for Deep Clean & Natural Whitening</small>
+    </header>
+
+    <main>
+      <div class="product-image">
+        <img src="https://i.imgur.com/lOmVi3h.jpg" alt="Charcoal Dental Cure Powder" />
+      </div>
+
+      <div class="product-details">
+        <h2>Pure & Cure Cosmetics</h2>
+        <h3>Charcoal Dental Cure Powder</h3>
+
+        <ul class="features">
+          <li>100% Natural & Chemical-Free</li>
+          <li>Daily Oral Care Solution</li>
+          <li>Mint Fresh Confidence</li>
+        </ul>
+
+        <div class="benefits">
+          <div class="benefit-item">
+            <div class="benefit-icon">🦷</div>
+            <div class="benefit-text">
+              <strong>REMOVES STAINS</strong><br />
+              Helps remove surface stains for a brighter smile
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon">🌿</div>
+            <div class="benefit-text">
+              <strong>NATURAL & SAFE</strong><br />
+              Made with natural activated charcoal
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon">✅</div>
+            <div class="benefit-text">
+              <strong>FRESH BREATH</strong><br />
+              Keeps your mouth fresh & clean
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon">🦷</div>
+            <div class="benefit-text">
+              <strong>STRONGER TEETH</strong><br />
+              Supports healthy gums & stronger teeth
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/923338146722" class="contact" target="_blank" rel="noopener">
+          <span class="whatsapp-icon">📱</span> Order Now on WhatsApp: 0333 8146722
+        </a>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        Pure & Cure Charcoal Dental Cure Powder is your daily solution for a cleaner, whiter & healthier smile. Powered by nature, trusted for results.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Side contact buttons -->
+  <div class="side-contact" aria-label="Contact Us">
+    <a href="https://wa.me/923338146722" target="_blank" rel="noopener" title="Chat on WhatsApp">
+      <span class="icon">📱</span> WhatsApp
+    </a>
+    <a href="mailto:moiezkhan209@gmail.com" title="Send Email">
+      <span class="icon">✉️</span> Email
+    </a>
+  </div>
+</body>
+</html>
